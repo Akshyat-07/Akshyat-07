@@ -27,7 +27,7 @@
 
 
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=akshyat-07&show_icons=true&locale=en&layout=compact" alt="akshyat-07" /></p>
+<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=akshyat-07&show_icons=true&locale=en&layout=compact" alt="akshyat-07" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=akshyat-07&show_icons=true&locale=en" alt="akshyat-07" /></p>
 
